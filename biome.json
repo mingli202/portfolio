@@ -13,7 +13,8 @@
     "bracketSameLine": false,
     "bracketSpacing": true,
     "expand": "auto",
-    "useEditorconfig": true
+    "useEditorconfig": true,
+    "includes": ["**", "!dist", "!wasm/**/*"]
   },
   "linter": {
     "enabled": true,
