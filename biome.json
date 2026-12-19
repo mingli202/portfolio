@@ -23,6 +23,11 @@
     },
     "includes": ["**", "!dist", "!wasm/**/*"]
   },
+  "css": {
+    "parser": {
+      "tailwindDirectives": true
+    }
+  },
   "javascript": {
     "formatter": {
       "jsxQuoteStyle": "double",
