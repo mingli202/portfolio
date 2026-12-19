@@ -45,7 +45,7 @@ export default function Me() {
         </div>
       </div>
       <div className="flex flex-col items-center gap-2 md:gap-4">
-        <p>U2 McGill Software Engineering Student</p>
+        <p>U3 McGill Software Engineering Student</p>
         <div className="flex flex-wrap justify-center gap-2 md:gap-4">
           <Go className="fill-text-secondary" />
           <Rust className="fill-text-secondary" />
