@@ -525,7 +525,9 @@ export function Zustand(props: SvgProps) {
         variants={hoverVariantBuilder(
           { fill: props.foregroundFill ?? "var(--text-color-secondary)" },
           { fill: "#000000" },
-        )} d="M123.18 48.288q.559.278.75.867a.166.166 0 0 1-.079.198q-.644.358-.685-.37-.002-.042-.071-.246l-.06-.17q-.056-.24.145-.28z"></motion.path>
+        )}
+        d="M123.18 48.288q.559.278.75.867a.166.166 0 0 1-.079.198q-.644.358-.685-.37-.002-.042-.071-.246l-.06-.17q-.056-.24.145-.28z"
+      ></motion.path>
       <motion.path
         variants={hoverVariantBuilder(
           { fill: props.foregroundFill ?? "var(--text-color-secondary)" },
@@ -855,7 +857,9 @@ export function Zustand(props: SvgProps) {
         variants={hoverVariantBuilder(
           { fill: props.foregroundFill ?? "var(--text-color-secondary)" },
           { fill: "#000000" },
-        )} d="M122.38 58.704a.259.762 30.6 0 1 .165-.788.259.762 30.6 0 1 .61-.524.259.762 30.6 0 1-.164.788.259.762 30.6 0 1-.611.524z"></motion.path>
+        )}
+        d="M122.38 58.704a.259.762 30.6 0 1 .165-.788.259.762 30.6 0 1 .61-.524.259.762 30.6 0 1-.164.788.259.762 30.6 0 1-.611.524z"
+      ></motion.path>
       <motion.path
         variants={hoverVariantBuilder(
           { fill: props.foregroundFill ?? "var(--text-color-secondary)" },
@@ -1486,7 +1490,9 @@ export function Zustand(props: SvgProps) {
         variants={hoverVariantBuilder(
           { fill: props.foregroundFill ?? "var(--text-color-secondary)" },
           { fill: "#000000" },
-        )} d="M30.88 76.049a.631.278 47.2 0 0-.109.037.631.278 47.2 0 0 .225.652.631.278 47.2 0 0 .633.276.631.278 47.2 0 0-.225-.653.631.278 47.2 0 0-.523-.312z"></motion.path>
+        )}
+        d="M30.88 76.049a.631.278 47.2 0 0-.109.037.631.278 47.2 0 0 .225.652.631.278 47.2 0 0 .633.276.631.278 47.2 0 0-.225-.653.631.278 47.2 0 0-.523-.312z"
+      ></motion.path>
       <motion.path
         variants={hoverVariantBuilder(
           { fill: props.foregroundFill ?? "var(--text-color-secondary)" },

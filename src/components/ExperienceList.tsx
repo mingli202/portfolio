@@ -13,7 +13,7 @@ export default function ExperienceList({ items, className, ...props }: Props) {
       {...props}
     >
       {items.map((item, i) => (
-        <ListItem key={item.title + `${i}`} {...item} />
+        <ListItem key={item.title + `${i.toString()}`} {...item} />
       ))}
     </div>
   );
